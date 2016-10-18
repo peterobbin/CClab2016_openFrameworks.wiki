@@ -25,7 +25,7 @@ When you compile code, the compilor (usually another program) takes the program 
 [Source](https://www.reddit.com/r/explainlikeimfive/comments/233dq5/eli5_what_does_it_mean_to_compile_code/)
 ##### Build/Debugging
 You have to build first. Even if you run debug, the IDE will build it and then start the app.
-Building the project does not mean starting the application. Debugging means: first, building the animation; then start the animation; while the application is running, spitting out useful  information for you to know if there’s something wrong. 
+Building the project does not mean starting the application. Debugging means: first, building the application; then start the application; while the application is running, spitting out useful  information for you to know if there’s something wrong. 
 
 ##### Do it in PC
 * Build -> Build Solution [F7]
