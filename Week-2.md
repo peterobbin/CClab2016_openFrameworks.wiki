@@ -4,6 +4,7 @@
 2. Install Add-on to support openFrameworks
 3. Download latest oF(0.9.4) for VS2015 from their website.
 4. open the empty example in ```OF_ROOT/examples/empty```project by clicking on the .sln file. (This is called solution file)
+
 #### MAC
 1. Install Xcode 8
 2. Download latest oF(0.9.4) for Xcode from their website.
