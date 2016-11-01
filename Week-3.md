@@ -101,6 +101,78 @@ example.cpp:
     };
 Why are we doing `example::setup()` in cpp file? Because we want to tell the compiler that the this function is belong to the example class. "Why can't they be associated automatically?", because you can have more than one class in your `.h` file and so as the `.cpp` file!
 
+#### A handy member function called "Constructor"
+
+A class **constructor** is a special member function of a class that is executed whenever we create new objects of that class. A constructor will have exact same name as the class and it does not have any return type at all, not even void. Constructors can be very useful for setting initial values for certain member variables. [Source](https://www.tutorialspoint.com/cplusplus/cpp_constructor_destructor.htm) A typical usage of constructor might look like this.
+
+example.h:
+
+```
+// class definition
+class example 
+{
+// public functions
+public:
+    void setup(){
+       //do something
+    };
+    void update(){
+       //do something
+    };
+    void draw(){
+       //do something
+    };
+    
+    // constructor here
+    example();
+    float mNumber;
+};
+```
+
+example.cpp:
+
+```
+#include "example.h"
+// constructor is initialized in here
+example::example(){
+}
+
+void example::setup(){
+   //do something
+};
+void example::update(){
+   //do something
+};
+void example::draw(){
+   //do something
+};
+```
+
+Using a constructor can help you to assign initial values to your objects. Like this:
+
+```
+example::example( float important_number) {
+   cout << "this class is being created" << endl;
+   mNumber = important_number;
+}
+```
+
+There is a constructor that does the same thing with different syntax:
+
+```
+example::example( float important_number): mNumber(important_number){
+   cout << "this class is being created" << endl;
+}
+```
+
+If you have more than one parameter and objects. Constructor got you covered.
+
+```
+example::example( float important_number, float useless_number): mNumber(important_number), mLuckyNumber(useless_number){
+   //...
+}
+```
+
 #### How to use a class in your main app?
 
 ##### #include
